@@ -22,7 +22,7 @@ else:
 if "WEB_BASE" in os.environ:
     WEB_BASE = os.environ["WEB_BASE"]
 else:
-    WEB_BASE = 'https://crawl.develz.org/tournament/0.34'
+    WEB_BASE = 'https://crawl.develz.org/tournament/0.35'
 
 LOCK = None
 
@@ -41,7 +41,7 @@ LOCKFILE = BASEDIR + '/tourney-py.lock'
 # Where to generate the tournament pages. Can be a directory relative to
 # current working directory of the script or a full path. Will be created if it
 # doesn't exist.
-SCORE_FILE_DIR = 'html.tourney0.34'
+SCORE_FILE_DIR = 'html.tourney0.35'
 
 SCORE_CSS = 'tourney-score.css'
 SCORE_CSS_PATH = SCORE_FILE_DIR + "/" + SCORE_CSS
@@ -52,14 +52,15 @@ CLAN_FILE_DIR = SCORE_FILE_DIR + '/' + CLAN_BASE
 IMAGE_FILE_DIR = SCORE_FILE_DIR + '/images'
 
 CAO_MORGUE_BASE = 'https://crawl.akrasiac.org/rawdata'
-CDI_MORGUE_BASE = 'https://crawl.dcss.io/crawl/morgue'
-CDO_MORGUE_BASE = 'https://crawl.develz.org/morgues/0.34'
-CUE_MORGUE_BASE = 'https://underhound.eu/crawl/morgue'
 CBR2_MORGUE_BASE = 'https://cbro.berotato.org/morgue'
-CPO_MORGUE_BASE = 'https://crawl.project357.org/morgue'
+CBRG_MORGUE_BASE = 'https://crawl-br.roguelikes.gg/morgue'
+CDI_MORGUE_BASE = 'https://crawl.dcss.io/crawl/morgue'
 CNC_MORGUE_BASE = 'https://archive.nemelex.cards/morgue'
+CPO_MORGUE_BASE = 'https://crawl.project357.org/morgue'
+CRG_MORGUE_BASE = 'https://crawl.roguelikes.gg/morgue'
+CUE_MORGUE_BASE = 'https://underhound.eu/crawl/morgue'
 CXC_MORGUE_BASE = 'https://crawl.xtahua.com/crawl/morgue'
-LLD_MORGUE_BASE = 'http://lazy-life.ddo.jp:8080/morgue-0.34'
+LLD_MORGUE_BASE = 'http://lazy-life.ddo.jp:8080/morgue-0.35'
 
 if LOCAL_TEST:
     XXX_TOURNEY_BASE = 'file:///' + os.getcwd() + '/' + SCORE_FILE_DIR
@@ -215,18 +216,20 @@ def morgue_link(xdict):
   stime = format_time( xdict['end_time'] )
   if src.find('cao') >= 0:
     base = CAO_MORGUE_BASE
-  elif src.find('cbr') >= 0:
+  elif src.find('cbr2') >= 0:
     base = CBR2_MORGUE_BASE
+  elif src.find('cbrg') >= 0:
+    base = CBRG_MORGUE_BASE
   elif src.find('cdi') >= 0:
     base = CDI_MORGUE_BASE
-  elif src.find('cdo') >= 0:
-    base = CDO_MORGUE_BASE
-  elif src.find('cpo') >= 0:
-    base = CPO_MORGUE_BASE
-  elif src.find('cue') >= 0:
-    base = CUE_MORGUE_BASE
   elif src.find('cnc') >= 0:
     base = CNC_MORGUE_BASE
+  elif src.find('cpo') >= 0:
+    base = CPO_MORGUE_BASE
+  elif src.find('crg') >= 0:
+    base = CRG_MORGUE_BASE
+  elif src.find('cue') >= 0:
+    base = CUE_MORGUE_BASE
   elif src.find('cxc') >= 0:
     base = CXC_MORGUE_BASE
   elif src.find('lld') >= 0:

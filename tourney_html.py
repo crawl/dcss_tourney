@@ -640,7 +640,8 @@ def make_milestone_string(w, src, make_links=False):
 def whereis(c, *players):
   where_data = []
   for p in players:
-    for src in ['cao','cbr2','cdi','cdo', 'cpo', 'cnc','cue','cxc','lld']:
+    for src in (['cao','cbr2', 'cbrg', 'cdi', 'cnc', 'cpo', 'crg', 'cue',
+                 'cxc', 'lld']):
       where = query.whereis_player(c, p, src)
       if not where:
         continue
@@ -658,9 +659,7 @@ def whereis_table(c):
   where_data = []
   for w in query.whereis_all_players(c):
     where = w[1]
-    if w[0] == 'csz':
-      pretty_src = 'cszo'
-    elif w[0] == 'cbr':
+    if w[0] == 'cbr':
       pretty_src = 'cbr2'
     else:
       pretty_src = w[0]

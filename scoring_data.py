@@ -7,9 +7,9 @@ import json
 import random
 from query_class import Query
 
-TOURNAMENT_VERSION = "0.34"
+TOURNAMENT_VERSION = "0.35"
 YEAR = "2026"
-START_TIME = datetime.datetime(2026, 2, 6, 20, 0)
+START_TIME = datetime.datetime(2026, 12, 4, 20, 0)
 END_TIME = START_TIME + datetime.timedelta(days=16)
 CLAN_CUTOFF_TIME = START_TIME + datetime.timedelta(days=7)
 
@@ -23,10 +23,11 @@ STREAK_MAX_CATEGORY_SCORE = 20000
 SERVERS = [
     ("CAO", "https://crawl.akrasiac.org:8443/"),
     ("CBR2", "https://cbro.berotato.org:8443/"),
+    ("CBRG", "https://crawl-br.roguelikes.gg/"),
     ("CDI", "https://crawl.dcss.io/"),
-#   ("CDO", None),
     ("CNC", "https://crawl.nemelex.cards/"),
     ("CPO", "https://crawl.project357.org/"),
+    ("CRG", "https://crawl.roguelikes.gg/"),
     ("CUE", "https://underhound.eu:8080/"),
     ("CXC", "https://crawl.xtahua.com/"),
     ("LLD", "http://lazy-life.ddo.jp:8080/"),

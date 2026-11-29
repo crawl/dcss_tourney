@@ -28,22 +28,22 @@ from query_class import Query
 from test_data import USE_TEST, TEST_YEAR, TEST_VERSION, TEST_START_TIME, TEST_END_TIME, TEST_HARE_START_TIME, TEST_LOGS, TEST_MILESTONES, TEST_CLAN_DEADLINE, LogSpec
 
 T_YEAR = TEST_YEAR or '2026'
-T_VERSION = TEST_VERSION or '0.34'
+T_VERSION = TEST_VERSION or '0.35'
 
 # Start and end of the tournament, UTC.
-START_TIME = TEST_START_TIME or (T_YEAR + '02062000')
-END_TIME   = TEST_END_TIME or (T_YEAR + '02222000')
+START_TIME = TEST_START_TIME or (T_YEAR + '12042000')
+END_TIME   = TEST_END_TIME or (T_YEAR + '12202000')
 
-# Deadline for forming teams.
+# The deadline for forming teams, which is one week after start of tournament.
 CLAN_DEADLINE = (TEST_CLAN_DEADLINE or
-                datetime.datetime(2026, 2, 13, 20))
+                datetime.datetime(2026, 12, 11, 20))
 
 DATE_FORMAT = '%Y%m%d%H%M'
 
 GAME_VERSION = T_VERSION
 
-# One day before tourney end
-HARE_START_TIME = TEST_HARE_START_TIME or (T_YEAR + '02212000')
+# One day before tourney end. This is no longer used
+HARE_START_TIME = TEST_HARE_START_TIME or (T_YEAR + '12192000')
 
 # Bot users to be excluded from the overall tournament stats and the realtime
 # categories. Note that the database views must also be updated with this user
@@ -52,37 +52,40 @@ BOT_USERS = ['qw', 'tstbtto']
 
 CAO = 'https://crawl.akrasiac.org/'
 CBR2 = 'https://cbro.berotato.org/'
+CBRG = 'https://crawl-br.roguelikes.gg/'
 CDI = 'https://crawl.dcss.io/crawl/'
-CDO = 'https://crawl.develz.org/'
-CPO = 'https://crawl.project357.org/'
 CNC = 'https://archive.nemelex.cards/'
+CPO = 'https://crawl.project357.org/'
+CRG = 'https://crawl.roguelikes.gg/'
 CUE = 'https://underhound.eu/crawl/'
 CXC = 'https://crawl.xtahua.com/crawl/'
 LLD = 'http://lazy-life.ddo.jp/'
 
 # Log and milestone files. The url is what we 'wget -c' from.
 LOGS = TEST_LOGS or [
-                LogSpec('cao', 'logfiles/cao-logfile-0.34', CAO + 'logfile34'),
-                LogSpec('cbr2', 'logfiles/cbr2-logfile-0.34', CBR2 + 'meta/0.34/logfile'),
-                LogSpec('cdi', 'logfiles/cdi-logfile-0.34', CDI + 'meta/crawl-0.34/logfile'),
-#               LogSpec('cdo', 'logfiles/cdo-logfile-0.34', CDO + 'allgames-0.34.txt'),
-                LogSpec('cpo', 'logfiles/cpo-logfile-0.34', CPO + 'dcss-logfiles-0.34'),
-                LogSpec('cnc', 'logfiles/cnc-logfile-0.34', CNC + 'meta/crawl-0.34/logfile'),
-                LogSpec('cue', 'logfiles/cue-logfile-0.34', CUE + 'meta/0.34/logfile'),
-                LogSpec('cxc', 'logfiles/cxc-logfile-0.34', CXC + 'meta/0.34/logfile'),
-                LogSpec('lld', 'logfiles/lld-logfile-0.34', LLD + 'mirror/meta/0.34/logfile'),
+                LogSpec('cao', 'logfiles/cao-logfile-0.35', CAO + 'logfile35'),
+                LogSpec('cbr2', 'logfiles/cbr2-logfile-0.35', CBR2 + 'meta/0.35/logfile'),
+                LogSpec('cbrg', 'logfiles/cbrg-logfile-0.35', CBRG + 'meta/0.35/logfile'),
+                LogSpec('cdi', 'logfiles/cdi-logfile-0.35', CDI + 'meta/crawl-0.35/logfile'),
+                LogSpec('cnc', 'logfiles/cnc-logfile-0.35', CNC + 'meta/crawl-0.35/logfile'),
+                LogSpec('cpo', 'logfiles/cpo-logfile-0.35', CPO + 'dcss-logfiles-0.35'),
+                LogSpec('crg', 'logfiles/cbrg-logfile-0.35', CRG + 'meta/0.35/logfile'),
+                LogSpec('cue', 'logfiles/cue-logfile-0.35', CUE + 'meta/0.35/logfile'),
+                LogSpec('cxc', 'logfiles/cxc-logfile-0.35', CXC + 'meta/0.35/logfile'),
+                LogSpec('lld', 'logfiles/lld-logfile-0.35', LLD + 'mirror/meta/0.35/logfile'),
   ]
 
 MILESTONES = TEST_MILESTONES or [
-                LogSpec('cao', 'milestones/cao-milestones-0.34', CAO + 'milestones34'),
-                LogSpec('cbr2', 'milestones/cbr2-milestones-0.34', CBR2 + 'meta/0.34/milestones'),
-                LogSpec('cdi', 'milestones/cdi-logfile-0.34', CDI + 'meta/crawl-0.34/milestones'),
-#              LogSpec('cdo', 'milestones/cdo-milestones-0.34', CDO + 'milestones-0.34.txt'),
-                LogSpec('cpo', 'milestones/cpo-milestones-0.34', CPO + 'dcss-milestones-0.34'),
-                LogSpec('cnc', 'milestones/cnc-milestones-0.34', CNC + 'meta/crawl-0.34/milestones'),
-                LogSpec('cue', 'milestones/cue-milestones-0.34', CUE + 'meta/0.34/milestones'),
-                LogSpec('cxc', 'milestones/cxc-milestones-0.34', CXC + 'meta/0.34/milestones'),
-                LogSpec('lld', 'milestones/lld-milestones-0.34', LLD + 'mirror/meta/0.34/milestones'),
+                LogSpec('cao', 'milestones/cao-milestones-0.35', CAO + 'milestones35'),
+                LogSpec('cbr2', 'milestones/cbr2-milestones-0.35', CBR2 + 'meta/0.35/milestones'),
+                LogSpec('cbrg', 'milestones/cbrg-milestones-0.35', CBRG + 'meta/0.35/milestones'),
+                LogSpec('cdi', 'milestones/cdi-logfile-0.35', CDI + 'meta/crawl-0.35/milestones'),
+                LogSpec('cnc', 'milestones/cnc-milestones-0.35', CNC + 'meta/crawl-0.35/milestones'),
+                LogSpec('cpo', 'milestones/cpo-milestones-0.35', CPO + 'dcss-milestones-0.35'),
+                LogSpec('crg', 'milestones/crg-milestones-0.35', CRG + 'meta/0.35/milestones'),
+                LogSpec('cue', 'milestones/cue-milestones-0.35', CUE + 'meta/0.35/milestones'),
+                LogSpec('cxc', 'milestones/cxc-milestones-0.35', CXC + 'meta/0.35/milestones'),
+                LogSpec('lld', 'milestones/lld-milestones-0.35', LLD + 'mirror/meta/0.35/milestones'),
   ]
 
 GAME_ALLOWLIST_FILE = 'game_allowlist.txt'
@@ -99,9 +102,9 @@ EXTENSION_FILE = 'modules.ext'
 TOURNAMENT_DB = 'tournament'
 COMMIT_INTERVAL = 3000
 # These rcfiles need to be updated from the servers every few hours.
-CRAWLRC_DIRECTORY_LIST = ['rcfiles/cao/', 'rcfiles/cbr2/', 'rcfiles/cdi/',
-    'rcfiles/cdo/', 'rcfiles/cpo/','rcfiles/cnc/', 'rcfiles/cue/',
-    'rcfiles/cxc/', 'rcfiles/lld/']
+CRAWLRC_DIRECTORY_LIST = ['rcfiles/cao/', 'rcfiles/cbr2/', 'rcfiles/cbrg/',
+    'rcfiles/cdi/', 'rcfiles/cnc/', 'rcfiles/cpo/', 'rcfiles/crg/',
+    'rcfiles/cue/', 'rcfiles/cxc/', 'rcfiles/lld/']
 
 LISTENERS = [ ]
 TIMERS = [ ]
@@ -959,9 +962,6 @@ def insert_xlog_db(cursor, xdict, filename, offset):
 def update_whereis(c, xdict, filename):
   player = xdict['name']
   src = xdict['src']
-  # CDO tiles and console are separate. But CDO no longer has tiles.
-  #if src == 'cdo' and xdict['tiles'] == '1':
-  #  src = 'cdt'
   start_time = xdict['start']
   mile_time = xdict['time']
   query_do(c, '''INSERT INTO whereis_table
@@ -972,9 +972,6 @@ def update_whereis(c, xdict, filename):
 def update_last_game(c, xdict, filename):
   player = xdict['name']
   src = xdict['src']
-  # CDO tiles and console are separate. But CDO no longer has tiles.
-  #if src == 'cdo' and xdict['tiles'] == '1':
-  #  src = 'cdt'
   start_time = xdict['start']
   query_do(c, '''INSERT INTO last_game_table
                       VALUES (%s, %s, %s)
