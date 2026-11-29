@@ -79,7 +79,7 @@ MILESTONES = TEST_MILESTONES or [
                 LogSpec('cao', 'milestones/cao-milestones-0.35', CAO + 'milestones35'),
                 LogSpec('cbr2', 'milestones/cbr2-milestones-0.35', CBR2 + 'meta/0.35/milestones'),
                 LogSpec('cbrg', 'milestones/cbrg-milestones-0.35', CBRG + 'meta/0.35/milestones'),
-                LogSpec('cdi', 'milestones/cdi-logfile-0.35', CDI + 'meta/crawl-0.35/milestones'),
+                LogSpec('cdi', 'milestones/cdi-milestones-0.35', CDI + 'meta/crawl-0.35/milestones'),
                 LogSpec('cnc', 'milestones/cnc-milestones-0.35', CNC + 'meta/crawl-0.35/milestones'),
                 LogSpec('cpo', 'milestones/cpo-milestones-0.35', CPO + 'dcss-milestones-0.35'),
                 LogSpec('crg', 'milestones/crg-milestones-0.35', CRG + 'meta/0.35/milestones'),
