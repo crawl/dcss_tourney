@@ -34,7 +34,7 @@ TEST_LOGS = USE_TEST and [
                  LogSpec('cdi', 'logfiles/cdi-logfile-0.35', CDI + 'meta/crawl-0.35/logfile'),
                  LogSpec('cnc', 'logfiles/cnc-logfile-0.35', CNC + 'meta/crawl-0.35/logfile'),
                  LogSpec('cpo', 'logfiles/cpo-logfile-0.35', CPO + 'dcss-logfiles-0.35'),
-                 LogSpec('crg', 'logfiles/cbrg-logfile-0.35', CRG + 'meta/0.35/logfile'),
+                 LogSpec('crg', 'logfiles/crg-logfile-0.35', CRG + 'meta/0.35/logfile'),
                  LogSpec('cue', 'logfiles/cue-logfile-0.35', CUE + 'meta/0.35/logfile'),
                  LogSpec('cxc', 'logfiles/cxc-logfile-0.35', CXC + 'meta/0.35/logfile'),
                  LogSpec('lld', 'logfiles/lld-logfile-0.35', LLD + 'mirror/meta/0.35/logfile'),
