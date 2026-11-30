@@ -123,7 +123,8 @@ def do_milestone_rune(c, mile):
   num_rune = query.player_count_runes(c, mile['name'], rune)
   player = mile['name']
   runes_found = query.player_count_distinct_runes(c, player)
-  if mile['dur'] <= 4860:
+  # 54 minutes
+  if mile['dur'] <= 3240:
     banner.award_banner(c, mile['name'], 'makhleb', 2)
   if runes_found == crawl.NRUNES:
     banner.award_banner(c, player, 'ashenzari', 3)
@@ -234,23 +235,26 @@ def do_milestone_br_enter(c, mile):
     banner.award_banner(c, mile['name'], 'trog', 1)
 
 def do_milestone_br_end(c, mile):
-  if mile['noun'] == 'Orc':
-    if not query.game_did_visit_lair(c, mile['name'], mile['start'], mile['time']):
-      banner.award_banner(c, mile['name'], 'kikubaaqudgha', 1)
-  if mile['noun'] == 'Depths':
-    if not query.game_did_visit_lair(c, mile['name'], mile['start'], mile['time']):
-      banner.award_banner(c, mile['name'], 'kikubaaqudgha', 2)
-  if mile['noun'] == 'D':
-    if mile['dur'] <= 3240 and mile['race'] != 'Formicid':
-      banner.award_banner(c, mile['name'], 'makhleb', 1)
+  if (mile['noun'] == 'Orc'
+      and not query.game_did_visit_lair(c, mile['name'], mile['start'], mile['time'])):
+    banner.award_banner(c, mile['name'], 'kikubaaqudgha', 1)
+  if (mile['noun'] == 'Depths'
+      and not query.game_did_visit_lair(c, mile['name'], mile['start'], mile['time'])):
+    banner.award_banner(c, mile['name'], 'kikubaaqudgha', 2)
   if mile['noun'] == 'Lair':
-    if mile['sklev'] < 13 and mile['race'] != 'Formicid' and mile['race'] != 'Gnoll':
-      if not query.did_worship_god(c, 'Ashenzari', mile['name'], mile['start'], mile['time']):
-        banner.award_banner(c, mile['name'], 'sif', 1)
-    if mile['xl'] < 13 and mile['race'] != 'Formicid':
-      if (not query.did_sacrifice(c, 'experience', mile['name'], mile['start'], mile['time'])
-          and not query.did_worship_god(c, 'Hepliaklqana', mile['name'], mile['start'], mile['time'])):
-        banner.award_banner(c, mile['name'], 'vehumet', 1)
+    # 27 minutes.
+    if mile['dur'] <= 1620 and mile['race'] != 'Formicid':
+      banner.award_banner(c, mile['name'], 'makhleb', 1)
+    if (mile['sklev'] < 13
+        and mile['race'] != 'Formicid'
+        and mile['race'] != 'Gnoll'
+        and not query.did_worship_god(c, 'Ashenzari', mile['name'], mile['start'], mile['time'])):
+      banner.award_banner(c, mile['name'], 'sif', 1)
+    if (mile['xl'] < 13
+        and mile['race'] != 'Formicid'
+        and not query.did_sacrifice(c, 'experience', mile['name'], mile['start'], mile['time'])
+        and not query.did_worship_god(c, 'Hepliaklqana', mile['name'], mile['start'], mile['time'])):
+      banner.award_banner(c, mile['name'], 'vehumet', 1)
     if mile['potionsused'] == 0 and mile['scrollsused'] == 0:
       banner.award_banner(c, mile['name'], 'ru', 2)
   if mile['noun'] == 'Elf' and mile['turn'] < 12000:
@@ -366,7 +370,8 @@ def crunch_winner(c, game, filename):
   game_start = game_start_time(game)
   game_end = game_end_time(game)
 
-  if game['dur'] <= 10800:
+  # Two hours, 27 minutes.
+  if game['dur'] <= 8820:
     banner.award_banner(c, player, 'makhleb', 3)
 
   if game['sk'] == 'Invocations':

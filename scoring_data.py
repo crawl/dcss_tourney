@@ -951,9 +951,9 @@ BANNERS = [
         "Makhleb",
         "Speed Demon",
         BannerTiers(
-            "Reach D:15 in 54 minutes as a non-Formicid.",
-            "Find a rune in 81 minutes.",
-            "Win the game in 3 hours.",
+            "Reach the end of Lair in 27 minutes as a non-Formicid.",
+            "Find a rune in 54 minutes.",
+            "Win the game in 2 hours and 27 minutes.",
         ),
         'Makhleb wants to see bloodshed as quickly as possible and will give players the bare minimum of time needed to prove themselves as <code>SPEED DEMONS</code>. Makhleb isn&apos;t interested in digging (and has cacodemons for that), so formicids are not eligible for the first tier of this banner.',
         "makhleb",

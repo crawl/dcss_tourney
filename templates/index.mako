@@ -297,15 +297,15 @@
   <!-- Changes -->
   <div class="row">
     <div class="col">
-      <h2 id="changes">Changes from the 0.33 tournament</h2>
+      <h2 id="changes">Changes from the 0.34 tournament</h2>
       <p>
       <ul>
         <li>
-          The Streak Length category now awards double points, with a maximum of 20,000 instead of 10,000.
-        </li>
-        <li>
-          The Most Pacific Win category is replaced with an Elyvilon Pacifist banner.
-        </li>
+          The Speed Demon banner now uses more aggressive time cutoffs. Tier
+          1 now requires reaching the end of Lair in 27 minutes instead of
+          reaching the end of Dungeon in 54 minutes. Tier 2 now requires
+          getting a rune in 54 minutes instead of 81, and Tier 3 requires
+          winning 2 hours, 27 minutes instead of 3 hours. </li>
       </ul>
       </p>
     </div>
