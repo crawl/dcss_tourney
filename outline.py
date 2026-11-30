@@ -446,13 +446,14 @@ def crunch_winner(c, game, filename):
 
   game_god = query.get_game_god(c, game)
   banner_god = game_god.lower().replace(' ', '_')
-  if (not game_god == 'faithless'):
+  if game_god != 'faithless':
     query.record_won_god(c, game['name'], game_god)
 
-  if game.get('igem') == query.MAX_GEMS:
-      banner.award_banner(c, player, 'uskayaw', 3)
-  elif game.get('igem') >= 3:
-      banner.award_banner(c, player, 'uskayaw', 2)
+  igem = game.get('igem', 0)
+  if igem == query.MAX_GEMS:
+    banner.award_banner(c, player, 'uskayaw', 3)
+  elif igem >= 3:
+    banner.award_banner(c, player, 'uskayaw', 2)
 
   if game.get('kills') < 1000:
       banner.award_banner(c, player, 'elyvilon', 3)
