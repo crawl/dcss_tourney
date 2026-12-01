@@ -15,6 +15,7 @@ HuEE
 HuAl
 HuCK
 HuSh
+HuSt
 HuMo
 HuWr
 HuWn
@@ -24,6 +25,7 @@ HuDe
 HuCA
 HuRe
 HuFw
+HuMy
 DEFi
 DEHW
 DEGl
@@ -41,6 +43,7 @@ DEEE
 DEAl
 DECK
 DESh
+DESt
 DEMo
 DEWr
 DEWn
@@ -50,6 +53,7 @@ DEDe
 DECA
 DERe
 DEFw
+DEMy
 KoFi
 KoHW
 KoGl
@@ -67,6 +71,7 @@ KoEE
 KoAl
 KoCK
 KoSh
+KoSt
 KoMo
 KoWr
 KoWn
@@ -76,6 +81,7 @@ KoDe
 KoCA
 KoRe
 KoFw
+KoMy
 MuFi
 MuHW
 MuGl
@@ -101,6 +107,7 @@ MuDe
 MuCA
 MuRe
 MuFw
+MuMy
 NaFi
 NaHW
 NaGl
@@ -118,6 +125,7 @@ NaEE
 NaAl
 NaCK
 NaSh
+NaSt
 NaMo
 NaWr
 NaWn
@@ -127,6 +135,7 @@ NaDe
 NaCA
 NaRe
 NaFw
+NaMy
 OnFi
 OnHW
 OnGl
@@ -144,6 +153,7 @@ OnEE
 OnAl
 OnCK
 OnSh
+OnSt
 OnMo
 OnWr
 OnWn
@@ -153,6 +163,7 @@ OnDe
 OnCA
 OnRe
 OnFw
+OnMy
 TrFi
 TrHW
 TrGl
@@ -170,6 +181,7 @@ TrEE
 TrAl
 TrCK
 TrSh
+TrSt
 TrMo
 TrWr
 TrWn
@@ -179,6 +191,7 @@ TrDe
 TrCA
 TrRe
 TrFw
+TrMy
 DrFi
 DrHW
 DrGl
@@ -196,6 +209,7 @@ DrEE
 DrAl
 DrCK
 DrSh
+DrSt
 DrMo
 DrWr
 DrWn
@@ -205,6 +219,7 @@ DrDe
 DrCA
 DrRe
 DrFw
+DrMy
 DgFi
 DgHW
 DgGl
@@ -220,6 +235,7 @@ DgAE
 DgEE
 DgAl
 DgSh
+DgSt
 DgWr
 DgWn
 DgAr
@@ -227,6 +243,7 @@ DgHs
 DgDe
 DgRe
 DgFw
+DgMy
 SpFi
 SpHW
 SpGl
@@ -244,6 +261,7 @@ SpEE
 SpAl
 SpCK
 SpSh
+SpSt
 SpMo
 SpWr
 SpWn
@@ -253,6 +271,7 @@ SpDe
 SpCA
 SpRe
 SpFw
+SpMy
 MiFi
 MiHW
 MiGl
@@ -270,6 +289,7 @@ MiEE
 MiAl
 MiCK
 MiSh
+MiSt
 MiMo
 MiWr
 MiWn
@@ -279,6 +299,7 @@ MiDe
 MiCA
 MiRe
 MiFw
+MiMy
 DsFi
 DsHW
 DsGl
@@ -296,6 +317,7 @@ DsEE
 DsAl
 DsCK
 DsSh
+DsSt
 DsMo
 DsWr
 DsWn
@@ -305,6 +327,7 @@ DsDe
 DsCA
 DsRe
 DsFw
+DsMy
 TeFi
 TeHW
 TeGl
@@ -322,6 +345,7 @@ TeEE
 TeAl
 TeCK
 TeSh
+TeSt
 TeMo
 TeWr
 TeWn
@@ -331,6 +355,7 @@ TeDe
 TeCA
 TeRe
 TeFw
+TeMy
 MfFi
 MfHW
 MfGl
@@ -348,6 +373,7 @@ MfEE
 MfAl
 MfCK
 MfSh
+MfSt
 MfMo
 MfWr
 MfWn
@@ -357,6 +383,7 @@ MfDe
 MfCA
 MfRe
 MfFw
+MfMy
 FeFi
 FeHW
 FeNe
@@ -371,14 +398,17 @@ FeEE
 FeAl
 FeCK
 FeSh
+FeSt
 FeMo
 FeWr
 FeWn
 FeAr
+FeHs
 FeDe
 FeCA
 FeRe
 FeFw
+FeMy
 OpFi
 OpHW
 OpGl
@@ -396,6 +426,7 @@ OpEE
 OpAl
 OpCK
 OpSh
+OpSt
 OpMo
 OpWr
 OpWn
@@ -405,6 +436,7 @@ OpDe
 OpCA
 OpRe
 OpFw
+OpMy
 DjFi
 DjHW
 DjGl
@@ -422,6 +454,7 @@ DjEE
 DjAl
 DjCK
 DjSh
+DjSt
 DjMo
 DjWr
 DjWn
@@ -431,6 +464,7 @@ DjDe
 DjCA
 DjRe
 DjFw
+DjMy
 GrFi
 GrHW
 GrGl
@@ -448,6 +482,7 @@ GrEE
 GrAl
 GrCK
 GrSh
+GrSt
 GrMo
 GrWr
 GrWn
@@ -457,6 +492,7 @@ GrDe
 GrCA
 GrRe
 GrFw
+GrMy
 FoFi
 FoHW
 FoGl
@@ -474,6 +510,7 @@ FoEE
 FoAl
 FoCK
 FoSh
+FoSt
 FoMo
 FoWr
 FoWn
@@ -483,6 +520,7 @@ FoDe
 FoCA
 FoRe
 FoFw
+FoMy
 VSFi
 VSHW
 VSGl
@@ -500,6 +538,7 @@ VSEE
 VSAl
 VSCK
 VSSh
+VSSt
 VSMo
 VSWr
 VSWn
@@ -509,6 +548,7 @@ VSDe
 VSCA
 VSRe
 VSFw
+VSMy
 BaFi
 BaHW
 BaGl
@@ -526,6 +566,7 @@ BaEE
 BaAl
 BaCK
 BaSh
+BaSt
 BaMo
 BaWr
 BaWn
@@ -535,6 +576,7 @@ BaDe
 BaCA
 BaRe
 BaFw
+BaMy
 GnFi
 GnHW
 GnGl
@@ -552,6 +594,7 @@ GnEE
 GnAl
 GnCK
 GnSh
+GnSt
 GnMo
 GnWr
 GnWn
@@ -561,32 +604,7 @@ GnDe
 GnCA
 GnRe
 GnFw
-AtFi
-AtHW
-AtGl
-AtNe
-AtBr
-AtBe
-AtHu
-AtCj
-AtEn
-AtFE
-AtIE
-AtSu
-AtAE
-AtEE
-AtAl
-AtCK
-AtSh
-AtMo
-AtWr
-AtWn
-AtAr
-AtHs
-AtDe
-AtCA
-AtRe
-AtFw
+GnMy
 MDFi
 MDHW
 MDGl
@@ -604,6 +622,7 @@ MDEE
 MDAl
 MDCK
 MDSh
+MDSt
 MDMo
 MDWr
 MDWn
@@ -613,6 +632,7 @@ MDDe
 MDCA
 MDRe
 MDFw
+MDMy
 CoFi
 CoHW
 CoGl
@@ -630,6 +650,7 @@ CoEE
 CoAl
 CoCK
 CoSh
+CoSt
 CoMo
 CoWr
 CoWn
@@ -639,6 +660,7 @@ CoDe
 CoCA
 CoRe
 CoFw
+CoMy
 PoFi
 PoHW
 PoGl
@@ -664,6 +686,7 @@ PoDe
 PoCA
 PoRe
 PoFw
+PoMy
 ReFi
 ReHW
 ReGl
@@ -689,3 +712,32 @@ ReDe
 ReCA
 ReRe
 ReFw
+ReMy
+GCFi
+GCHW
+GCGl
+GCNe
+GCBr
+GCBe
+GCHu
+GCCj
+GCEn
+GCFE
+GCIE
+GCSu
+GCAE
+GCEE
+GCAl
+GCCK
+GCSh
+GCSt
+GCMo
+GCWr
+GCWn
+GCAr
+GCHs
+GCDe
+GCCA
+GCRe
+GCFw
+GCMy
