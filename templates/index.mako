@@ -306,6 +306,9 @@
           reaching the end of Dungeon in 54 minutes. Tier 2 now requires
           getting a rune in 54 minutes instead of 81, and Tier 3 requires
           winning 2 hours, 27 minutes instead of 3 hours. </li>
+        <li>The potential Nemelex Choice combos are now taken from the set of
+        online games won in the past 9 versions of DCSS, instead of from those
+        won in all past versions.</li>
       </ul>
       </p>
     </div>
